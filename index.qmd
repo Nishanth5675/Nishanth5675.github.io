@@ -13,6 +13,6 @@ about:
       href: https://github.com/nishanth5675
     - icon: whatsapp
       text: whatsapp
-      href: 7624803174
+      href: "https://wa.me/917624803174"
     
 ---

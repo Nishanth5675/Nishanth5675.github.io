@@ -1,6 +1,5 @@
 ---
 title: Blog
-subtitle: 
 listing:
   contents: "*/index.qmd"
   sort: "date desc"
