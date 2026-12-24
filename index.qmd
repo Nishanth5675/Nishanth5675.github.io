@@ -11,6 +11,8 @@ about:
     - icon: github
       text: github
       href: https://github.com/nishanth5675
+    - icon: whatsapp
+      text: whatsapp
+      href: https://github.com/nishanth5675
     
 ---
-I am a teacher learner at Farm Hill Learning. 
