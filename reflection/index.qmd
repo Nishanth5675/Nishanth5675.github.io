@@ -1,0 +1,9 @@
+---
+title: Reflection
+subtitle: My reflections
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  categories: true
+---

@@ -24,6 +24,8 @@ website:
       left:
        - text: Blog
          href: blog/index.qmd
+       - text: Reflection
+         href: reflection/index.qmd
         
   
 
