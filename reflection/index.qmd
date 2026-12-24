@@ -1,6 +1,6 @@
 ---
 title: Reflection
-subtitle: My reflections
+subtitle: Brief accounts of my reflection 
 listing:
   contents: "*/index.qmd"
   sort: "date desc"
