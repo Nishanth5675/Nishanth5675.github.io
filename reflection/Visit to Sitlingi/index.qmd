@@ -4,6 +4,7 @@ subtitle: A brief account of my reflection after visiting the Tribal Health Init
 date: 2026-12-24
 categories:
     - Community
+page-layout: article
 ---
 
 Growing up in a conventional nuclear family with all the struggles and troubles for sustenance, I always imagined growth and money as the indicators of successful life, like most of us. It made me see all other possibilities as versions of failure that is chosen as no other is left for the larger group of leftovers.
