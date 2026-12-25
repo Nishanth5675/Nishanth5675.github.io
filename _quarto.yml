@@ -26,6 +26,8 @@ website:
          href: blog/index.qmd
        - text: Reflection
          href: reflection/index.qmd
+       - text: Education 
+         href: education/index.qmd
         
   
 
